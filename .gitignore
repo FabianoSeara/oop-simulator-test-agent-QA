@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# VS Code / Salesforce artifacts
+.vscode/
+.sf/
+catalog.json
+
+# Node modules (just in case)
+node_modules/
+
+# QA Agent temporary files and safety
+.qa/tmp/
+.claude/settings.local.json

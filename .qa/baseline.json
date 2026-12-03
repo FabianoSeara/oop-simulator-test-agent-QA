@@ -1,0 +1,16 @@
+{
+  "failing": {},
+  "git_sha": null,
+  "run_id": "20261201T232901Z-c476",
+  "tests": {
+    "test_simulator::test_truck_gets_free_rtg": [
+      "passed",
+      0.008
+    ],
+    "test_simulator::test_truck_waits_then_is_served_after_release": [
+      "passed",
+      0.001
+    ]
+  },
+  "time": "2026-12-01T23:29:01Z"
+}

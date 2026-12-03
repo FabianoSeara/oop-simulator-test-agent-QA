@@ -1,0 +1,9 @@
+{
+  "test_simulator::test_truck_gets_free_rtg": {
+    "count": 1,
+    "expires": "2026-12-08T23:54:39Z",
+    "reason": "flipped pass/fail >= 2 times in the last 10 runs",
+    "signature": "9d46ce0df8e4",
+    "since": "2026-12-01T23:54:39Z"
+  }
+}
